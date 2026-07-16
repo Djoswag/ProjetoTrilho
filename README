@@ -1,0 +1,113 @@
+ Simulador de Trem
+
+Projeto desenvolvido para a disciplina de Programação II, com o objetivo de simular o funcionamento de uma linha ferroviária utilizando Programação Orientada a Objetos e estruturas de dados em Java.
+
+- Sobre o projeto -
+
+O sistema simula uma linha de trem composta por dois pontos de partida (A e B) e um número aleatório de estações entre eles.
+
+Durante a execução da simulação:
+
+- Novos trens são criados nos horários definidos pelo enunciado;
+- Os trens percorrem o trilho em sentidos opostos;
+- Passageiros embarcam e desembarcam em cada estação;
+- O tempo de parada varia conforme a quantidade de passageiros;
+- O sistema controla a movimentação dos trens para evitar conflitos no trilho;
+- Ao final da simulação é gerado um relatório contendo as informações de cada estação.
+
+---
+
+Tecnologias utilizadas
+   -  IntelliJ IDEA -
+- Java
+- Programação Orientada a Objetos
+- Lista Duplamente Encadeada
+- ArrayList
+- Enum
+- Manipulação de Arquivos
+- Random
+
+---
+
+Estrutura do projeto
+
+```
+src
+│
+├── Main.java
+├── Simulador.java
+├── Trilho.java
+├── NoTrilho.java
+├── Trem.java
+├── Estacao.java
+├── RelogioSimulacao.java
+├── ControladorDesvios.java
+├── Relatorio.java
+├── TipoNo.java
+└── Sentido.java
+```
+
+---
+
+ Funcionalidades
+
+- ✅ Geração aleatória entre 10 e 30 estações
+- ✅ Trilho implementado utilizando lista duplamente encadeada
+- ✅ Criação automática de trens
+- ✅ Controle de sentido (A → B e B → A)
+- ✅ Movimentação minuto a minuto
+- ✅ Controle de embarque e desembarque
+- ✅ Tempo de parada nas estações
+- ✅ Controle de passageiros
+- ✅ Remoção automática dos trens ao final do percurso
+- ✅ Geração de relatório em arquivo `.txt`
+
+---
+
+ Conceitos praticados
+
+Durante o desenvolvimento deste projeto foram utilizados conceitos como:
+
+- Programação Orientada a Objetos
+- Encapsulamento
+- Enum
+- Estruturas de Dados
+- Lista Duplamente Encadeada
+- Algoritmos
+- Manipulação de Arquivos
+- Organização de código em múltiplas classes
+
+---
+
+Como executar
+
+1. Clone o repositório
+bash
+git clone https://github.com/SEU-USUARIO/ProjetoTrilho.git
+
+
+2. Abra o projeto no IntelliJ IDEA.
+
+3. Execute a classe `Main`.
+
+---
+
+Relatório
+
+Ao final da execução é gerado um arquivo `relatorio.txt` contendo:
+
+- Total de embarques por estação;
+- Total de desembarques por estação.
+
+
+
+
+---
+
+Autor
+
+Ass: Djovane S Santos.
+
+Estudante de Análise e Desenvolvimento de Sistemas (Tecnólogo) na UNISINOS.
+
+https://github.com/Djoswag
